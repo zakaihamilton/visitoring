@@ -39,7 +39,8 @@
     "db:migrate:deploy": "tsx scripts/migrate-deploy.ts",
     "build:react": "pnpm --dir packages/react run build",
     "ui:preview": "WATCHPACK_POLLING=true next dev --webpack --hostname 127.0.0.1 --port 3100",
-    "dev:preview": "WATCHPACK_POLLING=true next dev --webpack --hostname 127.0.0.1 --port 3100"
+    "dev:preview": "WATCHPACK_POLLING=true next dev --webpack --hostname 127.0.0.1 --port 3100",
+    "openapi:generate": "node scripts/generate-openapi.mjs"
   },
   "dependencies": {
     "bowser": "^2.11.0",
