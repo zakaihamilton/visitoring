@@ -1,7 +1,6 @@
 import { PublicHeader } from "@/app/components/PublicHeader";
 import publicHero from "./styles/public-hero.module.css";
 import {
-  ClosingCta,
   CustomEventsSection,
   PrivacySection,
   SetupSection,
@@ -22,7 +21,6 @@ export default function HomePage() {
         <CustomEventsSection />
         <PrivacySection />
         <SetupSection />
-        <ClosingCta />
         <WelcomeFooter />
       </div>
     </main>
