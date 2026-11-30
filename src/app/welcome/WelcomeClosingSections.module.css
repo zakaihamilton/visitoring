@@ -15,8 +15,7 @@
 }
 
 .actionsCopy h2,
-.privacyCopy h2,
-.closingCta h2 {
+.privacyCopy h2 {
   margin: 12px 0 14px;
   font-size: clamp(1.9rem, 4vw, 3rem);
   letter-spacing: -0.065em;
@@ -24,8 +23,7 @@
 }
 
 .actionsCopy p,
-.privacyCopy p,
-.closingCta p {
+.privacyCopy p {
   max-width: 590px;
   margin: 0;
   color: var(--muted);
@@ -131,8 +129,7 @@
   box-shadow: 0 24px 64px light-dark(#17363818, #c7e6e818);
 }
 
-.privacyEyebrow,
-.ctaEyebrow {
+.privacyEyebrow {
   color: light-dark(#a3d7c0, #285c45);
   font-size: var(--type-section-label);
   font-weight: 750;
@@ -239,66 +236,6 @@
   line-height: 1.6;
 }
 
-.closingCta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-  margin-top: 72px;
-  padding: 42px clamp(25px, 5vw, 58px);
-  border: 1px solid light-dark(#ffffff12, #00000012);
-  border-radius: 22px;
-  color: light-dark(#f8fbf6, #060904);
-  background:
-    radial-gradient(ellipse at 92% 0%, light-dark(#347e6e52, #81cbbb52), transparent 37%),
-    linear-gradient(125deg, light-dark(#102d2f, #d0edef), light-dark(#173d3d, #c2e8e8));
-  box-shadow: 0 22px 60px light-dark(#17363816, #c7e6e816);
-}
-
-.closingCta > div:first-child {
-  max-width: 610px;
-}
-
-.closingCta h2 {
-  margin-bottom: 9px;
-  font-size: clamp(1.7rem, 3.6vw, 2.5rem);
-}
-
-.closingCta p {
-  color: light-dark(#c4d6d0, #293b35);
-  font-size: var(--type-body);
-}
-
-.ctaActions {
-  display: grid;
-  flex: 0 0 auto;
-  justify-items: start;
-  gap: 13px;
-}
-
-.ctaPrimary {
-  min-height: 43px;
-  color: light-dark(#123434, #cbeded);
-  background: light-dark(#a3d7c0, #285c45);
-  box-shadow: 0 8px 22px light-dark(#061a1930, #e5f9f830);
-}
-
-.ctaPrimary:hover {
-  background: light-dark(#b8e4ce, #1b4731);
-}
-
-.ctaSecondary {
-  color: light-dark(#e2eee8, #111d17);
-  font-size: var(--type-compact);
-  font-weight: 650;
-  text-decoration-color: light-dark(#8fb8a4, #47705c);
-  text-underline-offset: 3px;
-}
-
-.ctaSecondary:hover {
-  color: light-dark(#a3d7c0, #285c45);
-}
-
 .footer {
   display: flex;
   align-items: center;
@@ -350,10 +287,6 @@
     gap: 28px;
   }
 
-  .closingCta {
-    align-items: flex-start;
-    flex-direction: column;
-  }
 }
 
 @media (max-width: 520px) {
@@ -397,21 +330,6 @@
 
   .setupSteps li {
     padding: 16px;
-  }
-
-  .closingCta {
-    gap: 24px;
-    margin-top: 48px;
-    padding: 28px 22px;
-    border-radius: 20px;
-  }
-
-  .closingCta h2 {
-    font-size: clamp(1.7rem, 7.5vw, 2.15rem);
-  }
-
-  .ctaActions {
-    width: 100%;
   }
 
   .footer {

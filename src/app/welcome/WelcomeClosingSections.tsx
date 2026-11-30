@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Tooltip } from "@/app/components/Tooltip";
 import welcomeStyles from "../welcome.module.css";
-import { DashboardSignInLink } from "./DashboardSignInLink";
 import styles from "./WelcomeClosingSections.module.css";
 
 export function CustomEventsSection() {
@@ -118,24 +117,6 @@ export function SetupSection() {
           </div>
         </li>
       </ol>
-    </section>
-  );
-}
-
-export function ClosingCta() {
-  return (
-    <section className={styles.closingCta} aria-labelledby="cta-title">
-      <div>
-        <div className={styles.ctaEyebrow}>Visitoring</div>
-        <h2 id="cta-title">Make your traffic easier to understand.</h2>
-        <p>Sign in to view your dashboard, or visit the guide to see how setup works.</p>
-      </div>
-      <div className={styles.ctaActions}>
-        <DashboardSignInLink className={`button ${styles.ctaPrimary}`} />
-        <Link href="/developers" className={styles.ctaSecondary}>
-          See the developer guide
-        </Link>
-      </div>
     </section>
   );
 }

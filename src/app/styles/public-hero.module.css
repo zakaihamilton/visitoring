@@ -65,6 +65,11 @@
   animation: dotPulse 2.8s ease-in-out infinite;
 }
 
+.hero .eyebrowDot {
+  box-shadow: none;
+  animation: none;
+}
+
 .hero h1 {
   font-size: var(--public-hero-title-size);
   font-weight: 650;

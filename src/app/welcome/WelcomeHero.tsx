@@ -11,12 +11,12 @@ export function WelcomeHero() {
       eyebrow="Private website analytics"
       title={
         <>
-          Know your traffic.
+          See what brings
           <br />
-          <em>Keep it simple.</em>
+          <em>visitors to your site.</em>
         </>
       }
-      description="Understand what brings people to your site and what they do next, with clear insights and thoughtful data collection."
+      description="Track page views, traffic sources, and custom events. Raw IP addresses are never stored, and Visitoring uses no cookies."
       actions={({ primary, secondary }) => (
         <>
           <DashboardSignInLink className={primary} />
@@ -43,7 +43,6 @@ export function WelcomeHero() {
       }
       visual={
         <>
-          <div className={styles.previewGlow} />
           <div className={styles.preview}>
             <div className={styles.previewTop}>
               <div className={styles.previewBrand}>
@@ -92,13 +91,6 @@ export function WelcomeHero() {
               </span>
               <span>Sample data</span>
             </div>
-          </div>
-          <div className={styles.floatingNote}>
-            <span className={styles.noteIcon}>↗</span>
-            <span>
-              <strong>Useful signals.</strong>
-              <small>No noisy tracking.</small>
-            </span>
           </div>
         </>
       }

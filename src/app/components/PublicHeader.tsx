@@ -21,7 +21,7 @@ export function PublicHeader({ page }: { page: "welcome" | "developers" }) {
           {secondaryLink.label}
         </Link>
         <Link href="/login" className="button buttonPrimary">
-          Log in <span aria-hidden>↗</span>
+          Sign in <span aria-hidden>↗</span>
         </Link>
       </nav>
     </header>
