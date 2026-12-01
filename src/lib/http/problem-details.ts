@@ -1,4 +1,4 @@
-export interface ProblemDetails {
+interface ProblemDetails {
   type: string;
   title: string;
   status: number;
@@ -10,7 +10,7 @@ export interface ProblemDetails {
   [key: string]: unknown;
 }
 
-export interface ProblemDetailsOptions {
+interface ProblemDetailsOptions {
   status: number;
   title: string;
   type?: string;
