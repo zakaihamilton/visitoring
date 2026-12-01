@@ -58,24 +58,12 @@
   }
 
   .nav {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    display: flex;
     width: 100%;
     align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
     gap: 5px;
-  }
-
-  .nav > :nth-child(1) {
-    justify-self: start;
-  }
-
-  .nav > :nth-child(2) {
-    justify-self: end;
-  }
-
-  .nav > :nth-child(3) {
-    grid-column: 2;
-    justify-self: end;
   }
 
   .nav :global(.button) {
