@@ -1,20 +1,20 @@
 import { createProblemResponse } from "./problem-details";
 
-export interface StoredIdempotentResponse {
+interface StoredIdempotentResponse {
   status: number;
   headers: Array<[string, string]>;
   body: string;
   createdAt: number;
 }
 
-export interface IdempotencyStore {
+interface IdempotencyStore {
   get(key: string): Promise<StoredIdempotentResponse | null> | StoredIdempotentResponse | null;
   set(key: string, response: StoredIdempotentResponse, ttlMs: number): Promise<void> | void;
   acquireLock(key: string, ttlMs: number): Promise<boolean> | boolean;
   releaseLock(key: string): Promise<void> | void;
 }
 
-export interface InMemoryIdempotencyStoreOptions {
+interface InMemoryIdempotencyStoreOptions {
   ttlMs?: number;
   maxEntries?: number;
   now?: () => number;
@@ -95,7 +95,7 @@ export class InMemoryIdempotencyStore implements IdempotencyStore {
   }
 }
 
-export interface WithIdempotencyOptions {
+interface WithIdempotencyOptions {
   store?: IdempotencyStore;
   ttlMs?: number;
   lockTtlMs?: number;
