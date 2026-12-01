@@ -22,7 +22,7 @@ describe("public navigation", () => {
     expect(document.activeElement).toBe(screen.getByRole("link", { name: "Developers" }));
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("link", { name: /Sign in/ }));
-    expect(screen.queryByText("Products")).not.toBeInTheDocument();
+    expect(screen.queryByText("Products")).toBeNull();
   });
 });
 
