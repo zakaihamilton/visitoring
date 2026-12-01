@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { DashboardShell, ProductSwitcher } from "panel-frame-ui";
+import { DashboardShell } from "panel-frame-ui";
 import type { ReactNode } from "react";
 import { BrandIcon } from "@/app/components/BrandIcon";
 import { OrganizationSwitcher } from "@/app/components/OrganizationSwitcher";
@@ -9,7 +9,6 @@ import { logoutAction } from "@/app/login/actions";
 import { selectOrganizationAction } from "@/app/organizations/actions";
 import { selectProjectAction } from "@/app/projects/actions";
 import type { CurrentUser, OrganizationAdmin } from "@/lib/auth";
-import { SUITE_PRODUCTS, SUITE_PRODUCT_LINKS_DISABLED } from "@/lib/suite-products";
 
 type VisitoringPage =
   | "overview"
@@ -60,13 +59,6 @@ export function VisitoringDashboardFrame({
           <BrandIcon />
           <span>Visitoring</span>
         </span>
-      }
-      productSwitcher={
-        <ProductSwitcher
-          currentProductId="visitoring"
-          disabled={SUITE_PRODUCT_LINKS_DISABLED}
-          products={SUITE_PRODUCTS}
-        />
       }
       sidebarContext={
         organizations && organizationId ? (
