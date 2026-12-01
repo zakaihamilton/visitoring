@@ -17,13 +17,12 @@ describe("public navigation", () => {
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("link", { name: "Visitoring home" }));
     await user.tab();
-    expect(document.activeElement).toBe(
-      screen.getByText("Products").closest("summary"),
-    );
-    await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("combobox", { name: "Color theme" }));
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("link", { name: "Developers" }));
+    await user.tab();
+    expect(document.activeElement).toBe(screen.getByRole("link", { name: /Sign in/ }));
+    expect(screen.queryByText("Products")).toBeNull();
   });
 });
 
