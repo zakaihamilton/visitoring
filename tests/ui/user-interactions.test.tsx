@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, it, vi } from "vitest";
 import { ThemeProvider } from "panel-frame-ui";
-import { PublicHeader } from "@/app/components/PublicHeader";
+import { describe, expect, it, vi } from "vitest";
 import { OrganizationSwitcher } from "@/app/components/OrganizationSwitcher";
+import { PublicHeader } from "@/app/components/PublicHeader";
 
 describe("public navigation", () => {
   it("supports keyboard access to the main links", async () => {
@@ -16,6 +16,10 @@ describe("public navigation", () => {
     );
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("link", { name: "Visitoring home" }));
+    await user.tab();
+    expect(document.activeElement).toBe(
+      screen.getByRole("button", { name: "Products Visitoring" }),
+    );
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("combobox", { name: "Color theme" }));
     await user.tab();
