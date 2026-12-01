@@ -18,7 +18,7 @@ describe("public navigation", () => {
     expect(document.activeElement).toBe(screen.getByRole("link", { name: "Visitoring home" }));
     await user.tab();
     expect(document.activeElement).toBe(
-      screen.getByRole("button", { name: "Products Visitoring" }),
+      screen.getByText("Products").closest("summary"),
     );
     await user.tab();
     expect(document.activeElement).toBe(screen.getByRole("combobox", { name: "Color theme" }));
