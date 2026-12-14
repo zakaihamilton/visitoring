@@ -3,6 +3,9 @@ name: Visitoring health
 on:
   push:
 
+permissions:
+  contents: read
+
 jobs:
   health:
     runs-on: ubuntu-latest
