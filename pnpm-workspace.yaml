@@ -10,3 +10,6 @@ allowBuilds:
 packages:
   - packages/react
 linkWorkspacePackages: true
+
+patchedDependencies:
+  ui-preview-kit@0.2.2: patches/ui-preview-kit@0.2.2.patch
