@@ -262,6 +262,30 @@
       "scope": ".",
       "file": "src/app/globals.css",
       "line": 49
+    },
+    {
+      "fingerprint": "f1de1f3153c0d774b5e02880",
+      "provider": "Publint",
+      "category": "package-health",
+      "type": "publint-use-type",
+      "scope": ".",
+      "file": "package.json"
+    },
+    {
+      "fingerprint": "7943794892e3c0a9d1e5db85",
+      "provider": "Publint",
+      "category": "package-health",
+      "type": "publint-nested-package-json-field-ignored",
+      "scope": ".",
+      "file": "package.json"
+    },
+    {
+      "fingerprint": "85cfe5bc5ae7300b033f619f",
+      "provider": "Publint",
+      "category": "package-health",
+      "type": "publint-use-files",
+      "scope": ".",
+      "file": "package.json"
     }
   ]
 }

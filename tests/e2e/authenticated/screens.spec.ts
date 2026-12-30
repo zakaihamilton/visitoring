@@ -17,6 +17,7 @@ async function signIn(page: Page) {
   await expect(page).toHaveURL(/\/projects(?:\?.*)?$/);
   await page.getByRole("button", { name: /Open project/ }).click();
   await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page.getByRole("heading", { name: "Traffic, at a glance." })).toBeVisible();
 }
 
 async function openMobileNavigation(page: Page) {
@@ -54,6 +55,7 @@ async function openScreen(page: Page, screen: Screen) {
   await page.getByRole("link", { name: "Sites and tracking" }).click();
   await expect(page).toHaveURL(/\/settings\/sites$/);
   if (screen === "users") {
+    await expect(page.getByRole("heading", { name: "Manage your sites" })).toBeVisible();
     await openMobileNavigation(page);
     await page.getByRole("link", { name: "Team members" }).click();
     await expect(page).toHaveURL(/\/settings\/users$/);

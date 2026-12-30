@@ -38,6 +38,9 @@
     },
     "styles": {
       "mode": "required"
+    },
+    "ui-design": {
+      "mode": "required"
     }
   },
   "baseline": {
