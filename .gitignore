@@ -16,3 +16,5 @@ coverage/
 .vercel
 playwright-report/
 test-results/
+
+.ui-preview/
