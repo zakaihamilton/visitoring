@@ -1,6 +1,6 @@
 import net, { type AddressInfo, type Server } from "node:net";
 import { Pool } from "pg";
-import { type ClientChannel, Client as SshClient, utils as sshUtils } from "ssh2";
+import ssh2, { type Client as SshClient, type ClientChannel } from "ssh2";
 import WebSocket, { createWebSocketStream } from "ws";
 
 export const DEFAULT_NANOGRES_IDENTITY_URL = "https://nanogres.vercel.app/api/workload-identity";
@@ -87,7 +87,7 @@ export async function requestWorkloadCredential(options: RequestWorkloadCredenti
     throw new Error("NANOGRES_IDENTITY_URL must be a clean HTTPS URL.");
   }
 
-  const keyPair = sshUtils.generateKeyPairSync("ed25519");
+  const keyPair = ssh2.utils.generateKeyPairSync("ed25519");
   const [algorithm, encodedKey] = keyPair.public.trim().split(/\s+/, 3);
   if (
     algorithm !== "ssh-ed25519" ||
@@ -203,7 +203,7 @@ export async function openWorkloadTunnel(
       webSocket.once("error", onError);
     });
 
-    const ssh = new SshClient();
+    const ssh = new ssh2.Client();
     const transport = createWebSocketStream(webSocket);
     let closed = false;
     const markClosed = () => {
